@@ -1,0 +1,21 @@
+body {
+  padding: 0 64px;
+}
+
+.nav-top {
+  flex-direction: row;
+  max-width: 1184px;
+  margin: 0 auto;
+}
+
+.nav-hamburger {
+  display: none;
+}
+
+.nav-menu {
+  display: flex;
+}
+
+.nav-actions {
+  display: flex;
+}

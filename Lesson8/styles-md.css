@@ -1,0 +1,11 @@
+body {
+  padding: 0 64px;
+}
+
+.nav-top {
+  flex-direction: row;
+}
+
+.nav-actions {
+  display: flex;
+}
