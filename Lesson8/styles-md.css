@@ -9,3 +9,53 @@ body {
 .nav-actions {
   display: flex;
 }
+
+.hero {
+  gap: 64px;
+  padding: 64px 0;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  left: -40px;
+  bottom: 0;
+  width: 65px;
+  height: 170px;
+  background-image: url("./assets/pattern.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+}
+
+.hero-visual {
+  max-width: 772px;
+}
+
+.hero-badge {
+  margin-bottom: 43px;
+}
+
+.hero-title {
+  font-size: 56px;
+  max-width: 650px;
+  margin-bottom: 43px;
+}
+
+.hero-description {
+  font-size: 18px;
+  max-width: 480px;
+  margin-bottom: 43px;
+}
+
+.hero-buttons {
+  flex-direction: row;
+  justify-content: center;
+  gap: 16px;
+  width: auto;
+}
+
+.hero-buttons .btn {
+  width: auto;
+}

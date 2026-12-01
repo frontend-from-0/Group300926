@@ -4,7 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Responsive design</title>
-    <!-- General CSS file with mobile first styles -->
     <link rel="stylesheet" href="./styles.css" />
 
     <link
@@ -20,61 +19,94 @@
     />
   </head>
   <body>
-    <!-- 
-   SM
-   logo
-   hamburger
-   
-   MD
-   hamburger
-   logo
-   login/singup
+    <header>
+      <nav class="nav-top">
+        <button aria-label="hamburger menu" class="nav-hamburger">
+          <img src="./assets/icons/hamburger.svg" alt="" aria-hidden="true" />
+        </button>
 
-   LG
-   logo
-   nav menu
-   login/singup
+        <a href="#" class="nav-logo">
+          <img src="./assets/logo.svg" alt="Travlog logo" />
+        </a>
 
+        <ul class="nav-menu text-sm-bold">
+          <li class="nav-list-item">
+            <a href="#" class="nav-link active">Home</a>
+          </li>
+          <li class="nav-list-item">
+            <a href="#" class="nav-link">Discover</a>
+          </li>
+          <li class="nav-list-item">
+            <a href="#" class="nav-link">Special Deals</a>
+          </li>
+          <li class="nav-list-item">
+            <a href="#" class="nav-link">Contact</a>
+          </li>
+        </ul>
 
-   
-   hamburger
-   logo
-   nav menu
-   login/singup
+        <ul class="nav-actions text-sm-bold">
+          <li>
+            <a href="#" class="btn btn-ghost">Log In</a>
+          </li>
+          <li>
+            <a href="#" class="btn btn-filled">Sign Up</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
 
--->
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <div class="hero-badge text-sm-bold">
+            <span>Explore the world!</span>
+            <img
+              src="./assets/icons/briefcase.svg"
+              alt=""
+              aria-hidden="true"
+              class="icon"
+            />
+          </div>
 
-    <nav class="nav-top">
-      <button aria-label="hamburger menu" class="nav-hamburger">
-        <img src="./assets/icons/hamburger.svg" alt="" aria-hidden="true" />
-      </button>
+          <h1 class="hero-title">
+            Travel <span class="text-secondary">top destination</span> of the world
+          </h1>
 
-      <a href="#" class="nav-logo">
-        <img src="./assets/logo.svg" alt="Travlog logo" />
-      </a>
-      <ul class="nav-menu text-sm-bold">
-        <li class="nav-list-item">
-          <a href="#" class="nav-link">Home</a>
-        </li>
-        <li class="nav-list-item">
-          <a href="#" class="nav-link">Discover</a>
-        </li>
-        <li class="nav-list-item">
-          <a href="#" class="nav-link">Special deals</a>
-        </li>
-        <li class="nav-list-item">
-          <a href="#" class="nav-link">Contact</a>
-        </li>
-      </ul>
+          <p class="hero-description">
+            We always make our customer happy by providing as many choices as
+            possible
+          </p>
 
-      <ul class="nav-actions text-sm-bold">
-        <li class="#">
-          <a href="#" class="btn btn-ghost">Log In</a>
-        </li> 
-        <li class="#">
-          <a href="#" class="btn btn-filled">Sing Up</a>
-        </li>
-      </ul>
-    </nav>
+          <div class="hero-buttons text-sm-bold">
+            <a href="#" class="btn btn-filled">Get Started</a>
+            <a href="#" class="btn btn-outline">
+              <img
+                src="./assets/icons/play.svg"
+                alt=""
+                aria-hidden="true"
+                class="icon"
+              />
+              <span>Watch Demo</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="./assets/hero-md.png" alt="Travel destinations collage" />
+        </div>
+      </section>
+      <section class="partners">
+        <img
+          src="./assets/partners-sm.png"
+          alt="Tripadvisor, Expedia, Booking.com, Airbnb, Orbitz"
+          class="partners-img-sm"
+        />
+        <img
+          src="./assets/partners-lg.png"
+          alt="Tripadvisor, Expedia, Booking.com, Airbnb, Orbitz"
+          class="partners-img-lg"
+        />
+      </section>
+    </main>
   </body>
 </html>
